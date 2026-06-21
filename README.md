@@ -6,6 +6,10 @@ Welcome to the Codex repository!
 
 This is a project repository for various code and resources.
 
+## Project Plans
+
+- [跨境电商网站项目推广计划](docs/cross-border-ecommerce-promotion-plan.md)
+
 ## Getting Started
 
 To get started with this project, follow these steps:
